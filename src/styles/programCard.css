@@ -1,0 +1,109 @@
+/* ===================== */
+/* PROGRAM CARD */
+/* ===================== */
+.program-card {
+  background-color: #0F172A;
+  border: 1px solid #1E293B;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.program-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* ===================== */
+/* IMAGE */
+/* ===================== */
+.program-image {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+}
+
+.program-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===================== */
+/* CONTENT */
+/* ===================== */
+.program-content {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.program-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #E5E7EB;
+  margin-bottom: 8px;
+}
+
+.program-desc {
+  font-size: 14px;
+  color: #CBD5E1;
+  line-height: 1.6;
+  flex-grow: 1;
+  margin-bottom: 16px;
+}
+
+/* ===================== */
+/* BUTTON */
+/* ===================== */
+.program-donate-btn {
+  background-color: #22C55E;
+  color: #022C22;
+  text-align: center;
+  padding: 10px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.program-donate-btn:hover {
+  background-color: #16A34A;
+  transform: scale(1.02);
+}
+
+/* ===================== */
+/* GRID (DESKTOP) */
+/* ===================== */
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+/* ===================== */
+/* RESPONSIVE MOBILE */
+/* ===================== */
+@media (max-width: 768px) {
+  .program-image {
+    height: 160px;
+  }
+
+  .program-title {
+    font-size: 16px;
+  }
+
+  .program-desc {
+    font-size: 13px;
+  }
+
+  .program-donate-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

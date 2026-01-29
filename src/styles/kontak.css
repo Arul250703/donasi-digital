@@ -1,0 +1,70 @@
+.kontak-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* HEADER */
+.kontak-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.kontak-header h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.kontak-header p {
+  color: #666;
+}
+
+/* INFO */
+.kontak-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+.kontak-item {
+  background: #f7f9f4;
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.kontak-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #4f7c2d;
+}
+
+.kontak-item a {
+  color: #333;
+  text-decoration: none;
+}
+
+.kontak-item a:hover {
+  text-decoration: underline;
+}
+
+/* INFO BOX */
+.kontak-box {
+  background: #4f7c2d;
+  color: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .kontak-info {
+    grid-template-columns: 1fr;
+  }
+
+  .kontak-header h1 {
+    font-size: 26px;
+  }
+}

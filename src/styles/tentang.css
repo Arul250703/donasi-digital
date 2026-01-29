@@ -1,0 +1,40 @@
+.tentang-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* HEADER */
+.tentang-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.tentang-header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.tentang-header p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+/* CONTENT */
+.tentang-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #334155;
+  margin-bottom: 18px;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .tentang-header h1 {
+    font-size: 26px;
+  }
+
+  .tentang-content p {
+    font-size: 15px;
+  }
+}
